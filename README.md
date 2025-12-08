@@ -11,3 +11,7 @@ To je na splošno moj prvi projekt repository v GitHub-u, kateri vsebuje za zač
 - Zdaj vem kako urejat datoteke znotraj repository-ev
 - Zdaj tudi razumem kaj sploh pomeni commit changes in kaj je njegova funkcija
 
+## Fun fact about me:
+
+Zelo rad hodim na krajše pohode.🚶🚶
+
